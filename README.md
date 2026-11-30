@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Callum 👋
 
-<!--
-**CJW3002/CJW3002** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MSc Data Science & AI graduate (University of Liverpool), BSc Economics (University of Bristol).
+I'm interested in **AI safety**, **LLM evaluation** and **interpretability**,
+especially how to tell when AI systems will behave reliably.
 
-Here are some ideas to get you started:
+### Featured project
+**[LLM Social Reasoning Probes](https://github.com/CJW3002/LLM-social-reasoning-probes)**:
+detecting from a model's internal activations when an LLM agent is about to
+break its assigned role under social pressure. 7 open-weight models,
+multi-agent dialogues, LLM-as-a-judge labelling and validated linear probes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tools
+Python · PyTorch · Hugging Face Transformers · scikit-learn · pandas
+
+### Contact
+[LinkedIn](https://www.linkedin.com/in/callum-wilkin-5a3b61251)
